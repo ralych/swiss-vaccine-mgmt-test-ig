@@ -7547,6 +7547,13 @@ Usage: #definition
 * group[=].element[=].target[=].display = "Vaccine product (medicinal product)"
 * group[=].element[=].target[=].equivalence = #equal
 
+// added 2026-11-24 (issue #1)
+* group[=].element[+].code = #1234567
+* group[=].element[=].display = "AntiGripal 1000"
+* group[=].element[=].target[+].code = #787859002
+* group[=].element[=].target[=].display = "Vaccineproduct (medicinal product)"
+* group[=].element[=].target[=].equivalence = #equal
+
 
 
 
