@@ -409,3 +409,6 @@ Description: "The list of vaccines available in Switzerland (Swissmedic authoriz
 
 // added 2026-11-13 (issue #4)
 * $ch-vacd-swissmedic-cs#135135 "Test135135"
+
+// added 2026-11-24 (issue #1)
+* $ch-vacd-swissmedic-cs#1234567 "AntiGripal 1000"

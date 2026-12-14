@@ -1116,3 +1116,10 @@ Usage: #definition
 * group[=].element[=].target[+].code = #34014006
 * group[=].element[=].target[=].display = "Viral disease (disorder)"
 * group[=].element[=].target[=].equivalence = #relatedto
+
+// added 2026-11-24 (issue #1)
+* group[=].element[+].code = #1234567
+* group[=].element[=].display = "AntiGripal 1000"
+* group[=].element[=].target[+].code = #34014006
+* group[=].element[=].target[=].display = "Viral disease (disorder)"
+* group[=].element[=].target[=].equivalence = #relatedto
