@@ -1138,6 +1138,13 @@ Usage: #definition
 * group[=].element[=].target[=].display = "Viral disease (disorder)"
 * group[=].element[=].target[=].equivalence = #relatedto
 
+// added 2026-12-14 (issue #2)
+* group[=].element[+].code = #1029384756
+* group[=].element[=].display = "TestTest"
+* group[=].element[=].target[+].code = #34014006
+* group[=].element[=].target[=].display = "Viral disease (disorder)"
+* group[=].element[=].target[=].equivalence = #relatedto
+
 // //////////////////////////////////////////////////////////////////////////////////////////
 // Old vaccines, missing swiss medic number                                               ///
 // //////////////////////////////////////////////////////////////////////////////////////////
