@@ -76,20 +76,7 @@ parameters:
   allow-extensible-warnings: true
   display-warnings: true  
   pin-canonicals: pin-multiples
-  special-url:
-    - http://fhir.ch/ig/ch-vacd/CodeSystem/ch-vacd-swissmedic-cs
-    - http://fhir.ch/ig/ch-vacd/CodeSystem/ch-vacd-myvaccines-cs
-    - http://fhir.ch/ig/ch-vacd/ValueSet/ch-vacd-targetdiseasesandillnessesundergoneforimmunization-vs
-    - http://fhir.ch/ig/ch-vacd/ValueSet/ch-vacd-vaccines-snomedct-vs
-    - http://fhir.ch/ig/ch-vacd/ValueSet/ch-vacd-oldswiss-vaccines-vs
-    - http://fhir.ch/ig/ch-vacd/ValueSet/ch-vacd-swissmedic-vaccines-vs
-    - http://fhir.ch/ig/ch-vacd/ValueSet/ch-vacd-vaccines-vs
-    - http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-targetdiseases-vaccines-cm
-    - http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-vaccines-sct-sm-cm
-    - http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-vaccines-sct-targetdiseases-cm
-    - http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-vaccines-sm-sct-cm
-    - http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-vaccines-targetdiseases-cm
-    - http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-vaccines-sm-targetdiseases-cm
+
 #
 # ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮
 # │ The menu property will be used to generate the input/menu.xml file. The menu is represented    │

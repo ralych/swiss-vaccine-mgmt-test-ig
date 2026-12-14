@@ -1,7 +1,7 @@
 Instance: ch-vacd-vaccines-sct-sm-cm
 InstanceOf: ConceptMap
 Usage: #definition
-* url = "http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-vaccines-sct-sm-cm"
+//* url = "http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-vaccines-sct-sm-cm"
 * name = "VaccineCodeSCTToVaccineCodeSM"
 * title = "Snomed CT VaccineCode To SwissMedic VaccineCode"
 * description = "In this ConceptMap the mappings from the codes out of the ValueSet [CH VACD Snomed CT for VaccineCode](ValueSet-ch-vacd-vaccines-snomedct-vs.html) to the codes out of the ValueSet [CH VACD Swissmedic code for VaccineCode](ValueSet-ch-vacd-vaccines-vs.html) are defined."

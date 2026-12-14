@@ -1,7 +1,7 @@
 Instance: ch-vacd-targetdiseases-vaccines-cm
 InstanceOf: ConceptMap
 Usage: #definition
-* url = "http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-targetdiseases-vaccines-cm"
+//* url = "http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-targetdiseases-vaccines-cm"
 * name = "TargetDiseaseToVaccineCodeMapping"
 * title = "TargetDisease To VaccineCode Mapping"
 * description = "Mappings from TargetDisease to VaccineCode according to the correcsponding valuesets"

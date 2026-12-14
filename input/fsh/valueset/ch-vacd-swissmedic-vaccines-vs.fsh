@@ -2,7 +2,7 @@ ValueSet: SwissMedicVaccines
 Id: ch-vacd-swissmedic-vaccines-vs
 Title: "CH VACD Swissmedic Authorized Vaccine Codes"
 Description: "The list of vaccines available in Switzerland (Swissmedic authorized)."
-* ^url = "http://fhir.ch/ig/ch-vacd/ValueSet/ch-vacd-swissmedic-vaccines-vs"
+//* ^url = "http://fhir.ch/ig/ch-vacd/ValueSet/ch-vacd-swissmedic-vaccines-vs"
 * ^status = #active
 * ^experimental = false
 

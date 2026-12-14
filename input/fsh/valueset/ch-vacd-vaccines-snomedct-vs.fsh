@@ -2,7 +2,7 @@ ValueSet: SnomedCTForVaccineCode
 Id: ch-vacd-vaccines-snomedct-vs
 Title: "CH VACD Snomed CT for VaccineCode"
 Description: "The list of vaccine products in Snomed CT list."
-* ^url = "http://fhir.ch/ig/ch-vacd/ValueSet/ch-vacd-vaccines-snomedct-vs"
+//* ^url = "http://fhir.ch/ig/ch-vacd/ValueSet/ch-vacd-vaccines-snomedct-vs"
 * ^status = #active
 * ^experimental = false
 

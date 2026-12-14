@@ -1,7 +1,7 @@
 Instance: ch-vacd-vaccines-sm-targetdiseases-cm
 InstanceOf: ConceptMap
 Usage: #definition
-* url = "http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-vaccines-sm-targetdiseases-cm"
+//* url = "http://fhir.ch/ig/ch-vacd/ConceptMap/ch-vacd-vaccines-sm-targetdiseases-cm"
 * name = "SwissmedicToTargetDiseaseMapping"
 * title = "Swissmedic vaccine codes To TargetDisease Mapping"
 * description = "ConceptMap for mapping Swissmedic vaccine codes to TargetDisease according to the correcsponding valuesets"
