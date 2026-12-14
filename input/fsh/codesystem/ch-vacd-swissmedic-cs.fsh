@@ -1959,3 +1959,18 @@ Description: "The vaccines Swissmedic has given an autorization number."
   * ^designation[=].value = "MyTestVaccine"
   * ^designation[+].language = #en
   * ^designation[=].value = "MyTestVaccine"
+
+// 120340560780 MyTest120340560780, Injektionslösung, MSC
+// added 2026-12-14 (issue #4)
+* #120340560780 "MyTest120340560780"
+  * ^definition = "120340560780 MyTest120340560780, Injektionslösung, MSC"
+  * ^designation[0].language = #de-CH
+  * ^designation[=].value = "MyTest120340560780"
+  * ^designation[+].language = #fr-CH
+  * ^designation[=].value = "MyTest120340560780"
+  * ^designation[+].language = #it-CH
+  * ^designation[=].value = "MyTest120340560780"
+  * ^designation[+].language = #rm-CH
+  * ^designation[=].value = "MyTest120340560780"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "MyTest120340560780"

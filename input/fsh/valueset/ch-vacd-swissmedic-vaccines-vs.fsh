@@ -418,3 +418,6 @@ Description: "The list of vaccines available in Switzerland (Swissmedic authoriz
 
 // added 2026-12-14 (issue #3)
 * $ch-vacd-swissmedic-cs#1230984567 "MyTestVaccine"
+
+// added 2026-12-14 (issue #4)
+* $ch-vacd-swissmedic-cs#120340560780 "MyTest120340560780"

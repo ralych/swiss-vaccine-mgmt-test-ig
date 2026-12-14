@@ -901,6 +901,9 @@ Usage: #definition
 * group[=].element[=].target[+].code = #1230984567
 * group[=].element[=].target[=].display = "MyTestVaccine"
 * group[=].element[=].target[=].equivalence = #relatedto
+* group[=].element[=].target[+].code = #120340560780
+* group[=].element[=].target[=].display = "MyTest120340560780"
+* group[=].element[=].target[=].equivalence = #relatedto
 
 
 // //////////////////////////////////////////////////////////////////////////////////////////// //////////////////////////////////////////////////////////////////////////////////////////
