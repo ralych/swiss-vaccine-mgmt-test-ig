@@ -1917,3 +1917,17 @@ Description: "The vaccines Swissmedic has given an autorization number."
   * ^designation[=].value = "Test135135"
   * ^designation[+].language = #en
   * ^designation[=].value = "Test135135"
+
+// added 2026-11-24 (issue #1)
+* #1234567 "AntiGripal 1000"
+  * ^definition = "1234567 AntiGripal 1000, Injektionslösung, Merck MSD"
+  * ^designation[0].language = #de-CH
+  * ^designation[=].value = "AntiGripal 1000"
+  * ^designation[+].language = #fr-CH
+  * ^designation[=].value = "AntiGripal 1000"
+  * ^designation[+].language = #it-CH
+  * ^designation[=].value = "AntiGripal 1000"
+  * ^designation[+].language = #rm-CH
+  * ^designation[=].value = "AntiGripal 1000"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "AntiGripal 1000"
