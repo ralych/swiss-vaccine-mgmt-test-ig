@@ -1974,3 +1974,18 @@ Description: "The vaccines Swissmedic has given an autorization number."
   * ^designation[=].value = "MyTest120340560780"
   * ^designation[+].language = #en
   * ^designation[=].value = "MyTest120340560780"
+
+// 800900, ChristmasVaccine, Merck
+// added 2026-12-17 (issue #5)
+* #800900 "ChristmasVaccine"
+  * ^definition = "800900, ChristmasVaccine, Merck"
+  * ^designation[0].language = #de-CH
+  * ^designation[=].value = "ChristmasVaccine"
+  * ^designation[+].language = #fr-CH
+  * ^designation[=].value = "ChristmasVaccine"
+  * ^designation[+].language = #it-CH
+  * ^designation[=].value = "ChristmasVaccine"
+  * ^designation[+].language = #rm-CH
+  * ^designation[=].value = "ChristmasVaccine"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "ChristmasVaccine"
