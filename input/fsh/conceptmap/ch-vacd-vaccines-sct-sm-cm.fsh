@@ -5394,6 +5394,9 @@ Usage: #definition
 * group[=].element[=].target[+].code = #800900
 * group[=].element[=].target[=].display = "ChristmasVaccine"
 * group[=].element[=].target[=].equivalence = #equal
+* group[=].element[=].target[+].code = #1122334455
+* group[=].element[=].target[=].display = "Christmas Vaccine"
+* group[=].element[=].target[=].equivalence = #equal
 
 //* group[=].element[+].code = #15461002000106
 //* group[=].element[=].display = "VIMKUNYA (vaccine)"

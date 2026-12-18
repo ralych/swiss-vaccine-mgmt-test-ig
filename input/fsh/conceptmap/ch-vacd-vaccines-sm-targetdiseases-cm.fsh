@@ -1151,3 +1151,10 @@ Usage: #definition
 * group[=].element[=].target[+].code = #34014006
 * group[=].element[=].target[=].display = "Viral disease (disorder)"
 * group[=].element[=].target[=].equivalence = #relatedto
+
+// added 2026-12-18 (issue #7)
+* group[=].element[+].code = #1122334455
+* group[=].element[=].display = "Christmas Vaccine"
+* group[=].element[=].target[+].code = #34014006
+* group[=].element[=].target[=].display = "Viral disease (disorder)"
+* group[=].element[=].target[=].equivalence = #relatedto
