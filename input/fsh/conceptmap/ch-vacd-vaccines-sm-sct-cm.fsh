@@ -7582,6 +7582,13 @@ Usage: #definition
 * group[=].element[=].target[=].display = "Vaccine product (medicinal product)"
 * group[=].element[=].target[=].equivalence = #equal
 
+// added 2026-12-18 (issue #7)
+* group[=].element[+].code = #1122334455
+* group[=].element[=].display = "Christmas Vaccine"
+* group[=].element[=].target[+].code = #787859002
+* group[=].element[=].target[=].display = "Vaccine product (medicinal product)"
+* group[=].element[=].target[=].equivalence = #equal
+
 
 
 

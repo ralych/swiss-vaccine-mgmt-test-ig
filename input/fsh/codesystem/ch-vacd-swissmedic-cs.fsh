@@ -1989,3 +1989,18 @@ Description: "The vaccines Swissmedic has given an autorization number."
   * ^designation[=].value = "ChristmasVaccine"
   * ^designation[+].language = #en
   * ^designation[=].value = "ChristmasVaccine"
+
+// 1122334455, Christmas Vaccine, Santa Global Inc.
+// added 2026-12-18 (issue #7)
+* #1122334455 "Christmas Vaccine"
+  * ^definition = "1122334455, Christmas Vaccine, Santa Global Inc."
+  * ^designation[0].language = #de-CH
+  * ^designation[=].value = "Christmas Vaccine"
+  * ^designation[+].language = #fr-CH
+  * ^designation[=].value = "Christmas Vaccine"
+  * ^designation[+].language = #it-CH
+  * ^designation[=].value = "Christmas Vaccine"
+  * ^designation[+].language = #rm-CH
+  * ^designation[=].value = "Christmas Vaccine"
+  * ^designation[+].language = #en
+  * ^designation[=].value = "Christmas Vaccine"
